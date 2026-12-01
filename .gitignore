@@ -3,6 +3,8 @@
 .env.*
 !.env.example
 .next/
+/apps/art-voice/next-env.d.ts
+*.tsbuildinfo
 .expo/
 dist/
 build/
