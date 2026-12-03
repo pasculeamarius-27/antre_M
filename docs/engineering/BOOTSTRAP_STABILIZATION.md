@@ -84,6 +84,12 @@ The integrated browser host again reported that it was unavailable. Art Voice re
 
 BA-002-C accepts the residual availability risk temporarily for the local synthetic bootstrap and its approved private LAN test. The active package context resolved the same dependency chain. The npm advisory reassessment covered 498 public package names and returned the same moderate minimatch advisory. Keep fingerprinting inputs and configuration controlled. Reassess at the earliest of SPIKE-001 completion, native distribution or TestFlight, introduction of relevant untrusted input, expansion beyond the synthetic bootstrap, availability of a compatible remediation, or any material exposure change. [Vendor advisory](https://github.com/advisories/GHSA-g3hv-75wg-m249)
 
+### H037 reassessment and SDFA-001-A
+
+Handoff 037 recorded matching locked and installed versions for `expo@58.1.0` → `@expo/fingerprint@0.22.0` → `minimatch@10.2.6`. The relevant local fingerprinting call sites used optimization level 1 by default. H037 established no compatible stable remediation within the verified Expo SDK direction. The technical risk remains open.
+
+[SDFA-001-A](GOVERNANCE_REGISTER.md#h038--secure-data-preparation-decisions) provides a bounded founder risk acceptance for the isolated synthetic SQL prototype after final P1 acceptance, subject to separate execution approval and without Expo fingerprinting. Its scope ends at prototype completion or the earliest applicable reconsideration trigger above, including the existing acceptance boundaries. This decision provides no technical closure or automatic extension of BA-002-C.
+
 ## Hermes deferral — BA-002-D
 
 Handoff 013 verified the Android JavaScript development bundle and a JavaScript export with `--no-bytecode`. Bytecode generation failed with `hermesc.exe: permission denied`. Handoff 014 reproduced the refusal with `-version`, verified the executable against the installed package's locked tarball, and left the execution restriction's source unresolved. BA-002-D defers further diagnostics to SPIKE-001. The promoted workspace verified iOS and Android JavaScript bundles. Native build, bytecode, signing, and distribution evidence remain separate.

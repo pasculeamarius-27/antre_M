@@ -44,7 +44,7 @@ These segments describe strategic audiences. Initial development focuses on inde
 
 ## ACIE conceptual role
 
-The proposed Antre Cultural Intelligence Engine (ACIE) connects the products conceptually. SDL-012 approves its logical capabilities and design principles. ACIE represents permissioned cultural knowledge and relates it to user context through cultural connection, reasoning, and evaluation. It supports personalized discovery, interpretation, conversation, commercial matching, and feedback-driven learning.
+The proposed Adaptive Cultural Interpretation Engine (ACIE) connects the products conceptually. SDL-012 approves its logical capabilities and design principles. ACIE represents permissioned cultural knowledge and relates it to user context through cultural connection, reasoning, and evaluation. It supports personalized discovery, interpretation, conversation, commercial matching, and feedback-driven learning. [RRC-NAM-001](STRATEGIC_DECISION_LOG.md#rrc-nam-001--acie-name) establishes the current name.
 
 Connections can be semantic, interdisciplinary, experiential, aesthetic, philosophical or existential, historical or cross-cultural, emotional or reflective, and serendipitous or contrasting. The approved approach combines hybrid AI, evidence-grounded reasoning, multidimensional evaluation, permissioned activation, commercial AI provider portability, comparison with general-purpose AI, and evidence-driven commercial evaluation. Component boundaries, infrastructure, and providers remain open.
 

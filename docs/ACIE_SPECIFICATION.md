@@ -1,6 +1,8 @@
-# Antre Cultural Intelligence Engine Specification
+# Adaptive Cultural Interpretation Engine Specification
 
 **Status** — v0.1 logical capability scope approved under [EA-001](MVP_SCOPE.md#founder-approval-ea-001). [SDL-012](STRATEGIC_DECISION_LOG.md) approves capabilities and strategic principles. Architecture, deployment boundaries, technology, and providers remain open.
+
+[RRC-NAM-001](STRATEGIC_DECISION_LOG.md#rrc-nam-001--acie-name) establishes Adaptive Cultural Interpretation Engine (ACIE) as the current name.
 
 ## Approved mission and capabilities
 

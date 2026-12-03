@@ -4,7 +4,7 @@
 
 ## Mission and conformity
 
-Antre is an AI-native, pre-seed, pre-revenue art-tech startup. Through Antre App, Antre Art Voice, and the Antre Cultural Intelligence Engine (ACIE), Antre aims to turn cultural interest into meaningful engagement and commercial demand for visual art. Personalized discovery and interpretation are central. Inspect the repository and approved baselines before assuming an implementation, technology, or product responsibility.
+Antre is an AI-native, pre-seed, pre-revenue art-tech startup. Through Antre App, Antre Art Voice, and the Adaptive Cultural Interpretation Engine (ACIE), Antre aims to turn cultural interest into meaningful engagement and commercial demand for visual art. Personalized discovery and interpretation are central. Inspect the repository and approved baselines before assuming an implementation, technology, or product responsibility.
 
 Deliver small, maintainable increments toward approved goals. Define observable outcomes and test consequential assumptions. Distinguish cultural engagement, stated interest, commercial intent, and completed transactions. Label unvalidated hypotheses. Preserve factual integrity, cultural authenticity, user autonomy, and transparent decision-making.
 

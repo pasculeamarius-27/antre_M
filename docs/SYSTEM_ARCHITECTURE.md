@@ -99,6 +99,8 @@ erDiagram
 
 The figure shows key cardinalities. Evidence may also refer to the exact work version and grant state. Grants can target specific resources and versions. Typed references, relationship transitions and version tokens are proposals to validate. No final schema or indexing commitment is made.
 
+The [ARM-001 logical review candidate](engineering/RELATIONAL_DATA_MODEL.md) elaborates this model for SQL-first validation under the existing SAA decisions. SPIKE-002 exercises independently attributed artist, curator and cultural mediator contributions through synthetic fixtures only. EA-001 remains the functional scope. The candidate defines no approved physical schema.
+
 ## Authorization and revocation
 
 All decisions require a valid session, controlled audience eligibility, trusted relationships where applicable, the resource, the action, the specific purpose, and current rights. Default denial applies to unknown states and purposes. The model cannot authorize actions.

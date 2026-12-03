@@ -370,3 +370,48 @@ Commercial interest must never be reported as a completed transaction.
 - **Dependencies** — SDL-002, SDL-010, SDL-012, SDL-013.
 - **Open implementation question** — What evidence advances each validation gate, and what qualifies as genuine commercial interest?
 - **Approval reference** — Engineering Handoff 001, SDL-014.
+
+## SGR-001 — Strategic and engineering gates
+
+**Status** — Founder-approved A–J, as recorded in Engineering Handoff 038 §3. The [approved strategic record, SGR-001 A–J](https://docs.google.com/document/d/15j3YelfyYkLeoWtDeZeYXoJCSpx6hz6nkMZlEEUANeo/edit) is authoritative for the full obligations. Apply them with the founder-approved Core Product Architecture Blueprint v0.1, [EA-001](MVP_SCOPE.md#founder-approval-ea-001), and the [approved architecture decisions](ARCHITECTURE_DECISIONS.md).
+
+| Decision | Approved direction and consequence |
+|---|---|
+| A | Use progressive engineering gates. Advance each affected boundary on its own evidence and applicable approval. |
+| B | Prioritize the core integrated product experience within EA-001. |
+| C | Preserve native readiness requirements. SPIKE-001 and unresolved native gates remain open. |
+| D | Reassess transitive dependency risk at its documented triggers and preserve the applicable lifecycle safeguards. See [BA-002-C](engineering/BOOTSTRAP_STABILIZATION.md#temporary-advisory-acceptance--ba-002-c). |
+| E | Use the approved current ACIE name in prospective documentation. See [RRC-NAM-001](#rrc-nam-001--acie-name). |
+| F | Prepare secure data foundations before SPIKE-002. P1 acceptance and operational approvals are prerequisites. |
+| G | Before each handoff, check current remaining Codex capacity in both the five-hour and weekly windows and their applicable reset times. Specify the selected model, risk-adjusted reasoning, relative effort, bounded scope and recovery checkpoints. Preserve evidence and approvals when limiting context. Usage consumption estimates carry no guarantee. Do not automatically purchase additional credits. |
+| H | Apply H.01–H.09: default to zero incremental cash expenditure, use local-first development followed by eligible free tiers, systematically seek startup credits, keep architecture portable and credit-aware, prevent uncontrolled billing and automatic recharge, use AI tokens efficiently, record normalized unit economics separately from actual cash expenditure, track the credit lifecycle including eligibility and expiry, and preserve security and quality. Credits are conditional. PostgreSQL remains the approved direction, Supabase remains conditional, and hosted activation retains its applicable approval. |
+| I | Adopt option B for synthetic multi-contributor validation. Preserve independent artist, curator and cultural mediator contributions, attribution and rights. Additional real professional participants, workflows and interfaces remain deferred under EA-001. |
+| J | Reconcile strategic and engineering documentation with the approved decisions while preserving historical records, active protections and open evidence gates. |
+
+These gates keep the initial product loop intact while isolating native, data and contribution risks in bounded validation. Review the affected decision if evidence materially changes product feasibility, exposure, cost or operational requirements. The [secure data preparation decisions](engineering/GOVERNANCE_REGISTER.md#h038--secure-data-preparation-decisions) record the engineering conditions.
+
+## RRC-NAM-001 — ACIE name
+
+**Status** — Founder-approved, as recorded in Engineering Handoff 038 §3. **Adaptive Cultural Interpretation Engine** is the definitive expansion of ACIE for prospective use. Historical wording, including the SDL-012 title, remains part of its original decision record. This naming decision preserves the approved capability scope. Reconsideration requires a new founder decision.
+
+## SRR-001 — Strategic reconciliation reference
+
+The [approved strategic record, SRR-001 reconciliation dispositions](https://docs.google.com/document/d/15j3YelfyYkLeoWtDeZeYXoJCSpx6hz6nkMZlEEUANeo/edit) remains authoritative. H039 identified this source for the reference preserved in P1 §16. H039-R1 records the following index for traceability.
+
+| Disposition | Subject |
+|---|---|
+| SRR-01 | Art-first identity |
+| SRR-02 | ACIE nomenclature |
+| SRR-03 | Motivation-led ideal customer profile |
+| SRR-04 | Multi-contributor foundation |
+| SRR-05 | Free contribution |
+| SRR-06 | Independent ecosystem relationships |
+| SRR-07 | Cultural demand formation |
+| SRR-08 | Artwork-first multimodal experience |
+| SRR-09 | Contextual Imagination Scaffolding research |
+| SRR-10 | Progressive deep-tech ambition |
+| SRR-11 | New York partner-led validation |
+| SRR-12 | Zero incremental cost |
+| SRR-13 | Evidence integrity |
+
+Prioritize SRR-02, SRR-04–07 and SRR-12–13 for applicable engineering preparation and preserve deferred items. L1/L2 full source recovery remains incomplete. RRC-03, RRC-04 and RRC-05 remain open. Preserve historical naming and source versions. Financial model changes, imports of unvalidated historical pilot metrics, engineering execution, public data-room changes and release actions remain outside this reconciliation authority.
